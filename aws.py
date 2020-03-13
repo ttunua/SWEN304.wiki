@@ -62,12 +62,12 @@ def getJobResults(jobId):
 
 # Document
 s3BucketName = "90kelburnparade"
-documentName = "2018_1_SWEN304.pdf"
-doc4 = "2019_1_SWEN304.pdf"
-doc2 = "2017_1_SWEN304.pdf"
-doc3 = "2016_1_SWEN304.pdf"
+doc2018 = "2018_1_SWEN304.pdf"
+doc2019 = "2019_2_SWEN304.pdf"
+doc2017 = "2017_2_SWEN304.pdf"
+doc2016 = "2016_2_SWEN304.pdf"
 
-jobId = startJob(s3BucketName, documentName)
+jobId = startJob(s3BucketName, doc2016)
 print("Started job with id: {}".format(jobId))
 if (isJobComplete(jobId)):
     response = getJobResults(jobId)
