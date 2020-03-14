@@ -67,7 +67,7 @@ doc2019 = "2019_2_SWEN304.pdf"
 doc2017 = "2017_2_SWEN304.pdf"
 doc2016 = "2016_2_SWEN304.pdf"
 
-jobId = startJob(s3BucketName, doc2016)
+jobId = startJob(s3BucketName, doc2018)
 print("Started job with id: {}".format(jobId))
 if isJobComplete(jobId):
     response = getJobResults(jobId)
