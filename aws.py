@@ -69,10 +69,11 @@ doc2016 = "2016_2_SWEN304.pdf"
 
 jobId = startJob(s3BucketName, doc2016)
 print("Started job with id: {}".format(jobId))
-if (isJobComplete(jobId)):
+if isJobComplete(jobId):
     response = getJobResults(jobId)
 
 # print(response)
+# aws s3 sync "{YOUR-LOCAL-PATH}" s3://{YOUR-BUCKET-NAME}
 
 # Print detected text
 for resultPage in response:
