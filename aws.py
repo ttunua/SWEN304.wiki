@@ -1,6 +1,10 @@
 import boto3
 import time
 
+# example taken from
+# using (https://aws.amazon.com/blogs/machine-learning/automatically-extract-text-and-structured-data-from-documents-with-amazon-textract/)
+# run this script with the appropriate AWS credentials and AWS cli
+
 
 def startJob(s3BucketName, objectName):
     response = None
