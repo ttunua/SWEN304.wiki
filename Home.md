@@ -1,4 +1,3 @@
-Welcome to the SWEN304 wiki!
 
 [course page](https://ecs.wgtn.ac.nz/Courses/SWEN304_2020T1/)
 
