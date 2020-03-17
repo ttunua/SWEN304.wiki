@@ -1,4 +1,6 @@
+[download this as pdf](https://github.com/ttunua/SWEN304/wiki/public/Assignment1.pdf)
 
+[download original pdf](https://github.com/ttunua/SWEN304/wiki/public/Assignment1_20_final.pdf)
 
 School of Engineering and Computer Science
 
@@ -12,7 +14,7 @@ Student ID:__________________
 
 The objective of this assignment is to test your understanding of database foundations, basic terms, and the relational data model. It is worth 10% of your final grade. The assignment is marked out of 100.
 
-The assignment is due on Friday, 3 April, 23:59 pm. Please submit your assignment in pdf with your student ID and Name via the submission system. Submissions without ID and name will incur 3 marks deduction from the total marks.
+The assignment is due on **Friday, 3 April, 23:59 pm.** Please submit your assignment in pdf with your student ID and Name via the submission system. Submissions without ID and name will incur 3 marks deduction from the total marks.
 
 
 ### Question 1 [10 marks]
