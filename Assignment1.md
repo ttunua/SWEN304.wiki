@@ -1,4 +1,4 @@
-[download this as pdf](https://github.com/ttunua/SWEN304/wiki/public/Assignment1.pdf)
+[download this as pdf with page breaks](https://github.com/ttunua/SWEN304/wiki/public/Assignment1.pdf)
 
 [download original pdf](https://github.com/ttunua/SWEN304/wiki/public/Assignment1_20_final.pdf)
 
