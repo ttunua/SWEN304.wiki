@@ -108,6 +108,8 @@ Staff number and Dob are suitable candidate keys which are unique for every staf
 
 **c) [2 marks]** Which of the candidate keys identified in part **b)** would you choose as the primary key?
 
+StaffNo(Staff number),because it’s possible that two staff have same Dob
+
 **d) [1 mark]** Add a record with your own data into the EMPLOYEE relation. How would you check that the primary key identified in part **c)** is still valid?
 
 <div style="page-break-after: always;"></div>
