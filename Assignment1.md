@@ -66,6 +66,13 @@ from lecture 2 page 6
 keys.
 
 
+[SWEN304_20.1_lecture_recordings_on_3_9_2020_(Mon)_default_b8fb68e5.mp4] - around 43 min
+
+this needs to be reformatted
+![image_37](public/image_37.png)
+
+
+
 <div style="page-break-after: always;"></div>
 
 
@@ -73,17 +80,27 @@ keys.
 
 Consider the instance of the STAFF relation shown in the following table. It stores basic data for restaurant staff.
 
-| **Employee** | **DoB**                                 | **StaffNo** | **JobTitle** |
-|:-------------|:----------------------------------------|:------------|:-------------|
-| Tom          | 22/01/1988  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| 85-11       | Waiter       |
-| Mickey       | 11/02/1996                              | 96-02       | Chef         |
-| Jerry        | 22/02/1989                              | 85-08       | Waiter       |
-| Tom          | 15/05/1990                              | 90-01       | Trainee      |
-| Alice        | 22/02/1989                              | 89-06       | Waiter       |
-| Minnie       | 12/07/1990                              | 90-04       | Manager      |
-| Minnie       | 25/11/1996                              | 96-22       | Waitress     |
+| **Employee** | **DoB**                                        | **StaffNo** | **JobTitle** |
+|:-------------|:-----------------------------------------------|:------------|:-------------|
+| Tom          | 22/01/1988  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | 85-11       | Waiter       |
+| Mickey       | 11/02/1996                                     | 96-02       | Chef         |
+| Jerry        | 22/02/1989                                     | 85-08       | Waiter       |
+| Tom          | 15/05/1990                                     | 90-01       | Trainee      |
+| Alice        | 22/02/1989                                     | 89-06       | Waiter       |
+| Minnie       | 12/07/1990                                     | 90-04       | Manager      |
+| Minnie       | 25/11/1996                                     | 96-22       | Waitress     |
 
 **a) [8 marks]** For every set of attributes (that is, for every subset of {Employee, DoB, StaffNo, JobTitle}) decide whether you can deduce that it is not a candidate key, assuming the instance is legal. Justify your answer.
+
+Candidate Key – A Candidate Key can be any column or a combination of columns that can qualify as unique key in database. There can be multiple Candidate Keys in one table. Each Candidate Key can qualify as Primary Key.
+
+{Employee } and {JobTitle} are not suitable candidate keys. Because It’s possible someone have same name (e.g. Minnie)and same job title(e.g. Waiter).These two kinds of values of properties can be duplicate respectively.
+
+{Employee} and {DoB} these two attributes can be a candidate key, because Employee can be duplicate but when we combine Employee with DoB it won’t cause DoB number is unique.
+
+{Employee} and {StaffNo} these two attributes can be a candidate key, because Employee can be duplicate but when we combine Employee with StuffNo it won’t cause stuff number is unique.
+
+Although {Employee, DoB} and {Employee ,StaffNo} can be candidate keys but DoB and StuffNo are minimal keys ,It means it’s unnecessary to combine them ,we can use {StuffNo} and {DoB} directly.
 
 **b) [5 marks]** For every remaining set of attributes (that is, every set not ruled out as a candidate key in part **a)**), discuss whether you consider it a suitable candidate key? Justify your answer.
 
