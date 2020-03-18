@@ -31,7 +31,36 @@ The assignment is due on **Friday, 3 April, 23:59 pm.** Please submit your assig
 **b) [2 marks]** What is a database management system (DBMS)? What is a
 database?
 
+**database management system**
+
+from textbook
+
+- A database management system (DBMS) is a computerized system that enables users to create and maintain a database.
+
+from lecture 2 page 6
+
+- a database management system (DBMS) is a general-purpose software system that facilitates the process of defining, constructing, manipulating, and sharing databases among various users and applications.
+
+**database**
+
+- a database (DB) is a collection of related data that is well structured and stored permanently
+
+
+
 **c) [2 marks]** What is a relation schema? What is a relation?
+
+**relation schema**
+
+· A Relation Schema is denoted by N( A1 , A2 , ..., An ) - N is the name of the relation
+- A1 , A2 , ..., An are the attributes of the relation Relation schema N ( R, C )
+- N is the name, R is the set of attributes, C is the set of constraints.
+
+**relation**
+
+- A relation is an instance of the relation schema N(A1 ,..., An ), denoted by r(N), or simply r if it satisfies all constraints of N
+
+
+
 
 **d) [2 marks]** What is a schema key? List the properties of schema
 keys.
