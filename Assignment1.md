@@ -104,6 +104,8 @@ Although {Employee, DoB} and {Employee ,StaffNo} can be candidate keys but DoB a
 
 **b) [5 marks]** For every remaining set of attributes (that is, every set not ruled out as a candidate key in part **a)**), discuss whether you consider it a suitable candidate key? Justify your answer.
 
+Staff number and Dob are suitable candidate keys which are unique for every staff in this table an don’t have .
+
 **c) [2 marks]** Which of the candidate keys identified in part **b)** would you choose as the primary key?
 
 **d) [1 mark]** Add a record with your own data into the EMPLOYEE relation. How would you check that the primary key identified in part **c)** is still valid?
