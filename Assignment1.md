@@ -185,6 +185,14 @@ removed, respectively.
 4. Delete tuple (‘36773’, ‘Kiwi’, ‘23XY’, 50, 21) from GOODS
 5. Delete tuple (‘46557’, ‘Apple’, ‘23XY’, 1, 21) from GOODS
 
+| Tuple | can be added/removed? | why                  |
+|:------|:----------------------|:---------------------|
+| 1     | n                     | cant add null values |
+| 2     |                       |                      |
+| 3     |                       |                      |
+| 4     |                       |                      |
+| 5     |                       |                      |
+
 <div style="page-break-after: always;"></div>
 
 ### Question 4 [25 marks]
