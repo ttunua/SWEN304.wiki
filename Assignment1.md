@@ -22,7 +22,10 @@ The assignment is due on **Friday, 3 April, 23:59 pm.** Please submit your assig
 
 **a) [4 marks]** Explain (in a few sentences) the meaning of the core terms `physical data independence' and ‘logical data independence’ in the context of database system architectures.
 
-start of assignment 1 answers
+![image_36](public/image_36.png)
+
+- Physical data independence is the capacity to change the internal schema without having to change the conceptual schema.
+- Logical data independence is the capacity to change the conceptual schema without having to change external schemas or application programs.
 
 
 **b) [2 marks]** What is a database management system (DBMS)? What is a
