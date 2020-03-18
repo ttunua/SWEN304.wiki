@@ -112,6 +112,12 @@ StaffNo(Staff number),because it’s possible that two staff have same Dob
 
 **d) [1 mark]** Add a record with your own data into the EMPLOYEE relation. How would you check that the primary key identified in part **c)** is still valid?
 
+
+respond to insert operation. if you try to insert new tuple with same value the dbms should reject the insertion
+
+
+
+
 <div style="page-break-after: always;"></div>
 
 ### Question 3 [10 marks]
