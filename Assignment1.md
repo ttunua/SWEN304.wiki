@@ -8,7 +8,6 @@ SWEN 304 **Database System Engineering**
 
 ### Assignment 1
 
-from working branch
 
 Name:______________________  
 Student ID:__________________
@@ -23,8 +22,17 @@ The assignment is due on **Friday, 3 April, 23:59 pm.** Please submit your assig
 
 **a) [4 marks]** Explain (in a few sentences) the meaning of the core terms `physical data independence' and ‘logical data independence’ in the context of database system architectures.
 
+![image_35](public/image_35.png)
+
+- Physical data independence is the capacity to change the internal schema without having to change the conceptual schema. Hence, the external schemas need not be changed as well
+
+- Logical data independence is the capacity to change the conceptual schema without having to change external schemas or application programs
+
 **b) [2 marks]** What is a database management system (DBMS)? What is a
 database?
+
+- a database management system (DBMS) is a general-purpose software system that facilitates the process of defining, constructing, manipulating, and sharing databases among various users and applications.
+- a database (DB) is a collection of related data that is well structured and stored permanently
 
 **c) [2 marks]** What is a relation schema? What is a relation?
 
