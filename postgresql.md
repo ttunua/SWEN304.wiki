@@ -41,6 +41,7 @@ Create the database and tables
         ('F15A', 'GreatFruits', 'Levin'),
         ('A15F', 'BetterFruits', 'Lower Hutt'),
         ('5AB32', 'NiceFruits', null);
+            
 
 
 
@@ -57,4 +58,62 @@ from a host terminal run
 
     docker exec postgres_304_a1 pg_dump -U postgres -W -d swen304a1 > backups.sql
 
-to dump a backup of the database 
+to dump a backup of the database
+
+INSERT INTO GOODS (gid, name, wid, in_stock, price)
+    VALUES
+       (557, 'Apple', '23XY', '50', '21');
+
+
+INSERT INTO goods (gid, name, wid, in_stock, price) VALUES ('55555', null, ‘F15A’, 2, 99);
+
+INSERT INTO goods (gid, name, wid, in_stock, price) VALUES (54556, ‘Lemon’, 'FV35’, 20, 43);
+
+    (‘XYZ4’, ‘Wellington’, ‘Yummy’) into WHOLESALER
+
+
+INSERT INTO goods
+       [ ( column_name [, ...] ) ]
+       VALUES ( value [, ...] )
+
+INSERT INTO books (id, title, author_id, subject_id)
+booktown-#        VALUES (41472, 'Practical PostgreSQL', 1212, 4);
+
+
+
+
+INSERT INTO WHOLESALER(wid, name, location)
+VALUES ('XYZ4', 'Wellington', 'Yummy');
+
+question 3 a) tuples
+
+(‘XYZ4’, ‘Wellington’, ‘Yummy’)  
+(*null*, ‘Tasty’, ‘Wellington’)  
+(‘FVT35’, ‘SweetFruits’, ‘Porirua’)  
+(‘A15F’, ‘BetterFruits’, null)  
+(‘23XY’, ‘GreatFruits’, ‘Wellington’)
+
+INSERT INTO WHOLESALER(wid, name, location)
+VALUES ('XYZ4', 'Wellington', 'Yummy');
+
+INSERT INTO WHOLESALER(wid, name, location)
+VALUES (null, 'Tasty', 'Wellington');
+
+INSERT INTO WHOLESALER(wid, name, location)
+VALUES ('FVT35', 'SweetFruits', 'Porirua');
+
+del INTO WHOLESALER(wid, name, location)
+VALUES ('A15F', 'BetterFruits', null);
+
+del INTO WHOLESALER(wid, name, location)
+VALUES ('23XY', 'GreatFruits', 'Wellington');
+
+
+DELETE FROM wholesaler
+WHERE wholesaler.wid = 'A15F';
+
+DELETE FROM wholesaler
+WHERE wholesaler.wid = '23XY';
+
+
+

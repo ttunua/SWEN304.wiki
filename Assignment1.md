@@ -40,6 +40,7 @@ from lecture 2 page 6
 
 - a database (DB) is a collection of related data that is well structured and stored permanently
 
+<div style="page-break-after: always;"></div>
 
 
 **c) [2 marks]** What is a relation schema? What is a relation?
@@ -53,8 +54,6 @@ from lecture 2 page 6
 **relation**
 
 - A relation is an instance of the relation schema N(A1 ,..., An ), denoted by r(N), or simply r if it satisfies all constraints of N
-
-
 
 
 **d) [2 marks]** What is a schema key? List the properties of schema
@@ -175,18 +174,58 @@ removed, respectively.
 *Justify your answers!*
 
 1. Insert tuple (‘55555’, *null*, ‘F15A’, 2, 99) into GOODS
+
+INSERT INTO WHOLESALER(wid, name, location)  
+VALUES ('XYZ4', 'Wellington', 'Yummy');
+
+![image_38](public/image_38.png)
+
+tuple added to wholesaler
+
+
 2. Insert tuple (‘54556’, ‘Lemon’, ‘FV35’, 20, 43) into GOODS
+
+INSERT INTO WHOLESALER(wid, name, location)  
+VALUES (null, 'Tasty', 'Wellington');
+
+![image_39](public/image_39.png)
+
+violates non null constraint
+
 3. Insert tuple (‘53557’, ‘Apple’, ‘5AB32’, 500, 1) into GOODS
+
+INSERT INTO WHOLESALER(wid, name, location)  
+VALUES ('FVT35', 'SweetFruits', 'Porirua');
+
+![image_40](public/image_40.png)
+
+cant add tuple for duplicate primary key
+
+
 4. Delete tuple (‘36773’, ‘Kiwi’, ‘23XY’, 50, 21) from GOODS
+
+DELETE FROM wholesaler  
+WHERE wholesaler.wid = 'A15F';
+
+![image_41](public/image_41.png)
+
+DELETE FROM wholesaler  DELETE FROM wholesaler  
+WHERE wholesaler.name = 'BetterFruits';
+
+![image_42](public/image_42.png)
+
+cant delete due to foreign key constraints
+
+
 5. Delete tuple (‘46557’, ‘Apple’, ‘23XY’, 1, 21) from GOODS
 
-| Tuple | can be added/removed? | why                  |
-|:------|:----------------------|:---------------------|
-| 1     | n                     | cant add null values |
-| 2     |                       |                      |
-| 3     |                       |                      |
-| 4     |                       |                      |
-| 5     |                       |                      |
+DELETE FROM wholesaler  
+WHERE wholesaler.wid = '23XY';
+
+cant delete due to foreign key constraints
+
+![image_43](public/image_43.png)
+
 
 <div style="page-break-after: always;"></div>
 
