@@ -216,26 +216,60 @@ removed, respectively.
 
 *Justify your answers!*
 
+INSERT INTO GOODS (gid, name, wid, in_stock, price)
+    VALUES
+       (557, 'Apple', '23XY', '50', '21'),
+       (85520, 'Pear', 'A15F', '0', '78'),
+       (63311, 'Pear', 'FVT35', '211', '49'),
+       (36773, 'Kiwi', '23XY', '50', '21'),
+       (36773, 'Kiwi', 'FVT35', '29', '22');
+
 1. Insert tuple (‘55555’, *null*, ‘F15A’, 2, 99) into GOODS
 
+        INSERT INTO WHOLESALER(wid, name, location)  
+        VALUES ('FVT35', 'SweetFruits', 'Porirua');
 
+cant add duplicates
+
+ ![image_44](public/image_44.png)
 
 
 2. Insert tuple (‘54556’, ‘Lemon’, ‘FV35’, 20, 43) into GOODS
 
+        INSERT INTO GOODS (gid, name, wid, in_stock, price)
+        VALUES (54556, 'Lemon', 'FV35', 20, 43);
 
+![image_45](public/image_45.png)
+
+foreign key constraint
 
 3. Insert tuple (‘53557’, ‘Apple’, ‘5AB32’, 500, 1) into GOODS
 
+        INSERT INTO GOODS (gid, name, wid, in_stock, price)
+        VALUES('53557', 'Apple', '5AB32', 500, 1);
 
-
+![image_46](public/image_46.png)
 
 4. Delete tuple (‘36773’, ‘Kiwi’, ‘23XY’, 50, 21) from GOODS
 
+        DELETE FROM goods  
+        WHERE goods.wid = '23XY' AND goods.name = 'Kiwi' AND goods.in_stock = 50 AND price = 21;
+
+![image_48](public/image_48.png)
 
 5. Delete tuple (‘46557’, ‘Apple’, ‘23XY’, 1, 21) from GOODS
 
+        DELETE FROM goods  
+        WHERE goods.wid = '46557' AND goods.name = 'Apple' AND goods.in_stock = 1 AND price = 21;
 
+![image_49](public/image_49.png)
+
+        DELETE FROM goods  
+        WHERE goods.name = 'Apple' AND goods.in_stock = 1 AND price = 21;
+
+![image_50](public/image_50.png)
+
+even relxaing the way we delete doesnt help. The tuple isnt appropriately formatted
 
 ### Question 4 [25 marks]
 
