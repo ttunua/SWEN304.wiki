@@ -80,4 +80,4 @@ This backup can be imported into a newly created postgreSQL docker container
 
 - from a host terminal import the backup to the database from a previous database dump
 
-    docker exec -i postgres_304_a1 psql -U postgres -d swen304a1 < backups.sql
+        docker exec -i postgres_304_a1 psql -U postgres -d swen304a1 < backups.sql
