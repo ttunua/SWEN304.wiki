@@ -1,18 +1,18 @@
 
-- remove the docker container
+- remove the docker container if it already exits
 
-docker rm -f postgres_304_a1
+        docker rm -f postgres_304_a1
 
 - run a new docker container
 
-docker run --name postgres_304_a1 -e POSTGRES_PASSWORD=password postgres:latest;
+        docker run --name postgres_304_a1 -e POSTGRES_PASSWORD=password postgres:latest;
 
 - create the database again
 
-docker exec -it postgres_304_a1 psql -U postgres
+        docker exec -it postgres_304_a1 psql -U postgres
 
-CREATE DATABASE swen304a1;
+        CREATE DATABASE swen304a1;
 
-- add the backup to the database from the database dump
+- import the backup to the database from a previous database dump
 
-docker exec -i postgres_304_a1 psql -U postgres -d swen304a1 < backups.sql
+        docker exec -i postgres_304_a1 psql -U postgres -d swen304a1 < backups.sql
