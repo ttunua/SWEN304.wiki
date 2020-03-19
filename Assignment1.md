@@ -216,9 +216,9 @@ cant delete due to foreign key constraints
 DELETE FROM wholesaler  
 WHERE wholesaler.wid = '23XY';
 
-cant delete due to foreign key constraints
-
 ![image_43](public/image_43.png)
+
+cant delete due to foreign key constraints
 
 
 <div style="page-break-after: always;"></div>
@@ -246,7 +246,7 @@ Your tasks are as follows:
 **a) [3 marks]** For the relation schema EVENT, identify all suitable
 candidate keys (if there are any). Explain your answer.
 
-**b) [5marks]**     Foreachoftherelationschemas,identifyallsuitableforeignkeys(ifthereare any). Explain your answer.
+**b) [5marks]**     For each of the relation schemas,identify all suitable foreign keys (if there are any). Explain your answer.
 
 **c) [3 marks]**    Is it possible to add an event booking to the database in the emailAddress of a client who is not listed in the CLIENT relation? Explain your answer.
 
