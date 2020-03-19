@@ -66,7 +66,7 @@ This backup can be imported into a newly created postgreSQL docker container
 - remove the docker container if it already exists
 
 
-    docker rm -f postgres_304_a1
+        docker rm -f postgres_304_a1
 
 - run a new docker container
 
