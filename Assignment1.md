@@ -160,14 +160,6 @@ Your tasks are as follows.
 4. Delete tuple (‘A15F’, ‘BetterFruits’, null) from WHOLESALER
 5. Delete tuple (‘23XY’, ‘GreatFruits’, ‘Wellington’) from WHOLESALER
 
-| Tuple | can be added/removed? | why                                                                         |
-|:------|:----------------------|:----------------------------------------------------------------------------|
-| 1     | n                     | The location should only be selected from a known list and checked on entry |
-| 2     | n                     | can't insert null values                                                    |
-| 3     | n                     | can't inset tuples with duplicate primary keys                              |
-| 4     | n                     | cant delete a relation for a tuple that isnt contained and cant be          |
-| 5     | n                     | can be removed but is a foreign key of Goods and a constraint should exist  |
-
 **b) [5 marks]** Decide which of the following tuples can be added or
 removed, respectively.
 
@@ -200,6 +192,8 @@ VALUES ('FVT35', 'SweetFruits', 'Porirua');
 ![image_40](public/image_40.png)
 
 cant add tuple for duplicate primary key
+
+<div style="page-break-after: always;"></div>
 
 
 4. Delete tuple (‘36773’, ‘Kiwi’, ‘23XY’, 50, 21) from GOODS
