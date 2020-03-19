@@ -11,7 +11,7 @@ from a second terminal run
 
     docker exec -it postgres_304_a1 psql -U postgres 
 
-to log in to postgresql
+to log in to postgreSQL
 
 Create the database and tables
 

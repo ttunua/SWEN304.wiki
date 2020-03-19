@@ -1,7 +1,3 @@
-[download this as pdf with page breaks](https://github.com/ttunua/SWEN304/wiki/public/Assignment1.pdf)
-
-[download original pdf](https://github.com/ttunua/SWEN304/wiki/public/Assignment1_20_final.pdf)
-
 School of Engineering and Computer Science
 
 SWEN 304 **Database System Engineering**
@@ -9,9 +5,8 @@ SWEN 304 **Database System Engineering**
 ### Assignment 1
 
 
-Name:______________________  
-Student ID:__________________
-
+Name: Te Rahui Tunua  
+Student ID: 300393930
 
 The objective of this assignment is to test your understanding of database foundations, basic terms, and the relational data model. It is worth 10% of your final grade. The assignment is marked out of 100.
 
