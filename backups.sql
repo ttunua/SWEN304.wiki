@@ -42,7 +42,7 @@ ALTER TABLE public.goods OWNER TO postgres;
 CREATE TABLE public.wholesaler (
     wid character varying(50) NOT NULL,
     name character varying(50) NOT NULL,
-    location character varying(355) NOT NULL
+    location character varying(355)
 );
 
 
@@ -70,7 +70,7 @@ COPY public.wholesaler (wid, name, location) FROM stdin;
 FVT35	Yummy	Wellington
 F15A	GreatFruits	Levin
 A15F	BetterFruits	Lower Hutt
-5AB32	NiceFruits	null
+5AB32	NiceFruits	\N
 \.
 
 

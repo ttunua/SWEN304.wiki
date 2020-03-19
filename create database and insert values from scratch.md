@@ -9,7 +9,7 @@ CREATE DATABASE swen304a1;
 CREATE TABLE WHOLESALER(
     wid VARCHAR (50) PRIMARY KEY,
    name VARCHAR (50) NOT NULL,
-   location VARCHAR (355) NOT NULL
+   location VARCHAR (355)
 );
 
 CREATE TABLE GOODS(
@@ -29,7 +29,7 @@ VALUES
     ('FVT35', 'Yummy', 'Wellington'),
     ('F15A', 'GreatFruits', 'Levin'),
     ('A15F', 'BetterFruits', 'Lower Hutt'),
-    ('5AB32', 'NiceFruits', 'null');
+    ('5AB32', 'NiceFruits', null);
 
 
 

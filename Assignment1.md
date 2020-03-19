@@ -150,7 +150,7 @@ Below you find instances of these two relation schemas:
 | FVT35 | Yummy        | Wellington |
 | F15A  | GreatFruits  | Levin      |
 | A15F  | BetterFruits | Lower Hutt |
-| 5AB32 | NiceFruits   | null       |
+| 5AB32 | NiceFruits   | *null*     |
 
 </td></tr> </table>
 
