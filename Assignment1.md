@@ -155,10 +155,61 @@ Your tasks are as follows.
 *Justify your answers!*
 
 1. Insert tuple (‘XYZ4’, ‘Wellington’, ‘Yummy’) into WHOLESALER
+
+        INSERT INTO WHOLESALER(wid, name, location)  
+        VALUES ('XYZ4', 'Wellington', 'Yummy');
+
+![image_38](public/image_38.png)
+
+tuple added to wholesaler
+
 2. Insert tuple (*null*, ‘Tasty’, ‘Wellington’) into WHOLESALER
+
+        INSERT INTO WHOLESALER(wid, name, location)  
+        VALUES (null, 'Tasty', 'Wellington');
+
+![image_39](public/image_39.png)
+
+violates non null constraint
+
 3. Insert tuple (‘FVT35’, ‘SweetFruits’, ‘Porirua’) into WHOLESALER
+
+        INSERT INTO WHOLESALER(wid, name, location)  
+        VALUES ('FVT35', 'SweetFruits', 'Porirua');
+
+![image_40](public/image_40.png)
+
+cant add tuple for duplicate primary key
+
+<div style="page-break-after: always;"></div>
+
 4. Delete tuple (‘A15F’, ‘BetterFruits’, null) from WHOLESALER
+
+
+        DELETE FROM wholesaler  
+        WHERE wholesaler.wid = 'A15F';
+
+![image_41](public/image_41.png)
+
+        DELETE FROM wholesaler  DELETE FROM wholesaler  
+        WHERE wholesaler.name = 'BetterFruits';
+
+![image_42](public/image_42.png)
+
+cant delete due to foreign key constraints
+
+
 5. Delete tuple (‘23XY’, ‘GreatFruits’, ‘Wellington’) from WHOLESALER
+
+        DELETE FROM wholesaler  
+        WHERE wholesaler.wid = '23XY';
+
+![image_43](public/image_43.png)
+
+cant delete due to foreign key constraints
+
+
+<div style="page-break-after: always;"></div>
 
 **b) [5 marks]** Decide which of the following tuples can be added or
 removed, respectively.
@@ -167,61 +218,24 @@ removed, respectively.
 
 1. Insert tuple (‘55555’, *null*, ‘F15A’, 2, 99) into GOODS
 
-INSERT INTO WHOLESALER(wid, name, location)  
-VALUES ('XYZ4', 'Wellington', 'Yummy');
 
-![image_38](public/image_38.png)
-
-tuple added to wholesaler
 
 
 2. Insert tuple (‘54556’, ‘Lemon’, ‘FV35’, 20, 43) into GOODS
 
-INSERT INTO WHOLESALER(wid, name, location)  
-VALUES (null, 'Tasty', 'Wellington');
 
-![image_39](public/image_39.png)
-
-violates non null constraint
 
 3. Insert tuple (‘53557’, ‘Apple’, ‘5AB32’, 500, 1) into GOODS
 
-INSERT INTO WHOLESALER(wid, name, location)  
-VALUES ('FVT35', 'SweetFruits', 'Porirua');
 
-![image_40](public/image_40.png)
-
-cant add tuple for duplicate primary key
-
-<div style="page-break-after: always;"></div>
 
 
 4. Delete tuple (‘36773’, ‘Kiwi’, ‘23XY’, 50, 21) from GOODS
 
-DELETE FROM wholesaler  
-WHERE wholesaler.wid = 'A15F';
-
-![image_41](public/image_41.png)
-
-DELETE FROM wholesaler  DELETE FROM wholesaler  
-WHERE wholesaler.name = 'BetterFruits';
-
-![image_42](public/image_42.png)
-
-cant delete due to foreign key constraints
-
 
 5. Delete tuple (‘46557’, ‘Apple’, ‘23XY’, 1, 21) from GOODS
 
-DELETE FROM wholesaler  
-WHERE wholesaler.wid = '23XY';
 
-![image_43](public/image_43.png)
-
-cant delete due to foreign key constraints
-
-
-<div style="page-break-after: always;"></div>
 
 ### Question 4 [25 marks]
 
