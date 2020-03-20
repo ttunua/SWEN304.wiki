@@ -271,6 +271,8 @@ foreign key constraint
 
 even relxaing the way we delete doesnt help. The tuple isnt appropriately formatted
 
+<div style="page-break-after: always;"></div>
+
 ### Question 4 [25 marks]
 
 Suppose your software company is planning to build a relational database for a new event booking system. The following relation schemas are part of the underlying database schema.
