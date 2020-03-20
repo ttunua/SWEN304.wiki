@@ -1,4 +1,3 @@
-sidebar
 
 [home](home)  
 [2016](2016_exam)  
