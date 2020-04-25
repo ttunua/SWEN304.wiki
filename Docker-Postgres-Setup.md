@@ -20,7 +20,7 @@ Didn’t install Postgres on Mac so used docker to connect to the Postgres serve
 
         docker run --rm   --name pg-docker -e POSTGRES_PASSWORD=docker -d -p 5432:5432 -v $HOME/docker/volumes/postgres:/var/lib/postgresql/data  postgres
 
-- Connect to the Postgres server, using docker, as the user postgres
+- Connect to the Postgres server, using docker, as the user postgres. Then do some things like create a database and some tables with info
 	
         docker exec -it pg-docker psql -U postgres
 
