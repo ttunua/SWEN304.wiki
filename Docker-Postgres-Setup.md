@@ -12,7 +12,13 @@ Using Docker for Postgres
 
 - Run the Postgres container with the directory we just created for saving/loading 
 
-        docker run --rm --name swen304docker -e POSTGRES_PASSWORD=docker -d -p 5432:5432 -v $HOME/docker/volumes/postgres:/var/lib/postgresql/data  postgres
+        docker run --rm \
+                   --name swen304docker \
+                   -e POSTGRES_PASSWORD=docker \
+                   -d \
+                   -p 5432:5432 \
+                   -v $HOME/docker/volumes/postgres:/var/lib/postgresql/data \
+                   postgres
 
 — rm: Automatically remove the container and it’s associated file system upon exit. In general, if we are running lots of short term containers, it is good practice to to pass rm flag to the docker run command for automatic cleanup and avoid disk space issues. We can always use the v option (described below) to persist data beyond the lifecycle of a container
 
@@ -36,6 +42,12 @@ Using Docker for Postgres
 
 - When you run the docker container again the data created before will be loaded, for example
 
-        docker run --rm   --name swen304docker -e POSTGRES_PASSWORD=docker -d -p 5432:5432 -v $HOME/docker/volumes/postgres:/var/lib/postgresql/data  postgres
+                docker run --rm \
+                   --name swen304docker \
+                   -e POSTGRES_PASSWORD=docker \
+                   -d \
+                   -p 5432:5432 \
+                   -v $HOME/docker/volumes/postgres:/var/lib/postgresql/data \
+                   postgres
 
 The run command will check the directory we created earlier and load in data saved when the previous container was killed
