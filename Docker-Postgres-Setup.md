@@ -55,7 +55,7 @@ The run command will check the directory we created earlier and load in data sav
 
 DataGrip
 
-We can setup DataGrip to connect to the docker container exposing itself over port 5432 as localhost 
+We can setup DataGrip to connect to the docker container exposing itself over port 5432 on localhost 
 
 
 - Setup and add the drivers for postgres when prompted. Then add a Data Source
