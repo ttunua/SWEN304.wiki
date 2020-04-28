@@ -43,11 +43,26 @@ Using Docker for Postgres
 - When you run the docker container again the data created before will be loaded, for example
 
                 docker run --rm \
-                   --name swen304docker \
-                   -e POSTGRES_PASSWORD=docker \
-                   -d \
-                   -p 5432:5432 \
-                   -v $HOME/docker/volumes/postgres:/var/lib/postgresql/data \
-                   postgres
+                           --name swen304docker \
+                           -e POSTGRES_PASSWORD=docker \
+                           -d \
+                           -p 5432:5432 \
+                           -v $HOME/docker/volumes/postgres:/var/lib/postgresql/data \
+                           postgres
 
 The run command will check the directory we created earlier and load in data saved when the previous container was killed
+
+
+DataGrip
+
+We can setup DataGrip to connect to the docker container exposing itself over port 5432 as localhost 
+
+
+- Setup and add the drivers for postgres when prompted. Then add a Data Source
+ ![](public/Screen Shot 2020-04-28 at 1.14.07 PMedit.png)
+ 
+- You can connect to the swen304a1 database (or any created) by filling in the fields here. Recall the user is 'postgres' and the password is 'docker'
+ ![](public/Screen Shot 2020-04-28 at 1.15.25 PM.png)
+ 
+- When we have successfully connected we can look at info
+ ![](public/Screen Shot 2020-04-28 at 1.21.39 PM.png)
