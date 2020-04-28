@@ -52,6 +52,10 @@ Using Docker for Postgres
 
 The run command will check the directory we created earlier and load in data saved when the previous container was killed
 
+- to remove the container data and start again delete the directory:
+
+        rm -f -r $HOME/docker/volumes/postgres
+
 
 DataGrip
 
