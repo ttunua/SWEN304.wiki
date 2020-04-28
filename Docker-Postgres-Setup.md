@@ -59,10 +59,10 @@ We can setup DataGrip to connect to the docker container exposing itself over po
 
 
 - Setup and add the drivers for postgres when prompted. Then add a Data Source
- ![](public/Screen Shot 2020-04-28 at 1.14.07 PMedit.png)
+ ![](public/dockerpostgres1.png)
  
 - You can connect to the swen304a1 database (or any created) by filling in the fields here. Recall the user is 'postgres' and the password is 'docker'
- ![](public/Screen Shot 2020-04-28 at 1.15.25 PM.png)
+ ![](public/dockerpostgres2.png)
  
 - When we have successfully connected we can look at info
- ![](public/Screen Shot 2020-04-28 at 1.21.39 PM.png)
+ ![](public/dockerpostgres3.png)
